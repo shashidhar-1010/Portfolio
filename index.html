@@ -2,767 +2,875 @@
 <html lang="en">
   <head>
     <title>Shashidhar Reddy Ananthula Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
 
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-    
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
+    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet" />
 
-    <link rel="stylesheet" href="css/aos.css">
+    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css" />
+    <link rel="stylesheet" href="css/animate.css" />
 
-    <link rel="stylesheet" href="css/ionicons.min.css">
-    
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="css/owl.carousel.min.css" />
+    <link rel="stylesheet" href="css/owl.theme.default.min.css" />
+    <link rel="stylesheet" href="css/magnific-popup.css" />
 
+    <link rel="stylesheet" href="css/aos.css" />
 
+    <link rel="stylesheet" href="css/ionicons.min.css" />
 
+    <link rel="stylesheet" href="css/flaticon.css" />
+    <link rel="stylesheet" href="css/icomoon.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
 
-<style>
+    <style>
+      /* ==============================
+         GLOBAL (safe responsive helpers)
+         ============================== */
+      html,
+      body {
+        overflow-x: hidden;
+      }
 
-/*======================================
-//--//-->   ABOUT
-======================================*/
+      img {
+        max-width: 100%;
+        height: auto;
+      }
 
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
+      /* Improve tap targets on mobile */
+      a,
+      button {
+        touch-action: manipulation;
+      }
 
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
+      /* ==============================
+         NAVBAR: mobile close button + better mobile behavior
+         (works with your existing bootstrap + template)
+         ============================== */
+      /* Make the collapsed menu feel like a proper mobile drawer */
+      @media (max-width: 991.98px) {
+        #ftco-navbar .navbar-collapse {
+          margin-top: 12px;
+          padding: 14px 14px 18px;
+          border-radius: 12px;
+          background: rgba(0, 0, 0, 0.92);
+          border: 1px solid rgba(255, 255, 255, 0.08);
+          backdrop-filter: blur(10px);
+        }
 
-.about-mf .about-img img {
-  margin-left: 10px;
-}
+        #ftco-navbar .navbar-nav .nav-item {
+          margin: 6px 0;
+        }
 
+        #ftco-navbar .navbar-nav .nav-link {
+          padding: 10px 10px;
+          border-radius: 10px;
+        }
 
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
+        #ftco-navbar .navbar-nav .nav-link:focus {
+          outline: 2px solid rgba(255, 189, 57, 0.7);
+          outline-offset: 2px;
+        }
+      }
 
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: #ffbd39;
-}
+      /* Close button inside expanded menu (mobile only) */
+      .nav-close {
+        display: none;
+        align-items: center;
+        justify-content: space-between;
+        padding: 8px 6px 14px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+        margin-bottom: 10px;
+      }
 
-/* #home-section .one-third.js-fullheight.img {
-  min-height: 420px !important;
-  max-width: 45% !important;
-  background-size: contain !important;
-  background-position: center 30% !important;
-  background-repeat: no-repeat !important;
-} */
+      .nav-close .nav-close-title {
+        color: rgba(255, 255, 255, 0.85);
+        font-weight: 600;
+        letter-spacing: 0.2px;
+      }
 
-#home-section .one-third.js-fullheight.img {
-  min-height: 100vh !important;
-  max-width: 45% !important;
-  background-size: contain !important;
-  background-position: center 50% !important;
-  background-repeat: no-repeat !important;
-}
+      .nav-close .nav-close-btn {
+        appearance: none;
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        background: rgba(255, 255, 255, 0.06);
+        color: #fff;
+        padding: 8px 10px;
+        border-radius: 10px;
+        line-height: 1;
+        cursor: pointer;
+      }
 
+      .nav-close .nav-close-btn:hover {
+        background: rgba(255, 255, 255, 0.12);
+      }
 
-/* Make Home/Hero always fill the full screen */
-#home-section,
-#home-section .home-slider,
-#home-section .slider-item,
-#home-section .js-fullheight {
-  height: 100vh !important;
-  min-height: 100vh !important;
-}
+      @media (max-width: 991.98px) {
+        .nav-close {
+          display: flex;
+        }
+      }
 
+      /* Optional: prevent page scroll when menu is open on mobile */
+      body.nav-open {
+        overflow: hidden;
+      }
 
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
+      /* ==============================
+         ABOUT (your styles)
+         ============================== */
+      .about-mf .box-shadow-full {
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+      }
 
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
+      .about-mf .about-img {
+        margin-bottom: 2rem;
+      }
 
-/* ===== Technical Expertise (Icons) ===== */
-.tech-mf .title-s {
-  margin-bottom: 12px;
-}
+      .about-mf .about-img img {
+        margin-left: 10px;
+      }
 
-.tech-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 14px;
-}
+      /* ===== Typing Animation ===== */
+      #typing-animation {
+        position: relative;
+        font-size: 30px;
+        font-weight: bold;
+        color: #fff;
+        overflow: hidden;
+        white-space: nowrap;
+      }
 
-.tech-block {
-  padding: 12px 12px;
-  border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 6px;
-  background: rgba(255,255,255,0.02);
-}
+      #typing-animation:before {
+        content: "";
+        top: 0;
+        left: 0;
+        width: 0;
+        height: 100%;
+        background-color: #ccc;
+        animation: typing-cursor 0.5s ease-in-out infinite;
+      }
 
-.tech-title {
-  margin-bottom: 10px;
-  font-weight: 600;
-  color: rgba(255,255,255,0.92);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
+      @keyframes typing-cursor {
+        from {
+          width: 5px;
+        }
+        to {
+          width: 0;
+        }
+      }
 
-.tech-title .icon {
-  font-size: 18px;
-  color: #ffbd39; /* same as your progress-bar color */
-}
+      /* ===== Technical Expertise (Icons) ===== */
+      .tech-mf .title-s {
+        margin-bottom: 12px;
+      }
 
-.tech-items {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px 10px;
-}
+      .tech-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
 
-.tech-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 10px;
-  border-radius: 999px;
-  border: 1px solid rgba(255,255,255,0.10);
-  color: rgba(255,255,255,0.78);
-  font-size: 13px;
-  line-height: 1;
-  background: rgba(0,0,0,0.20);
-}
+      .tech-block {
+        padding: 12px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 6px;
+        background: rgba(255, 255, 255, 0.02);
+      }
 
-.tech-item .icon {
-  font-size: 14px;
-  color: rgba(255,255,255,0.85);
-}
+      .tech-title {
+        margin-bottom: 10px;
+        font-weight: 600;
+        color: rgba(255, 255, 255, 0.92);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
 
-.tech-item{
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-}
+      .tech-title i {
+        color: #ffbd39;
+      }
 
-.tech-ico{
-  font-size: 14px;
-  color: #ffbd39; /* matches theme */
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-}
+      .tech-items {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 10px;
+      }
 
-.tech-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+      .tech-item {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 13px;
+        background: rgba(0, 0, 0, 0.2);
+        line-height: 1.2;
+      }
 
-.tech-block {
-  padding: 12px;
-  border: 1px solid rgba(255,255,255,0.08);
-  border-radius: 6px;
-  background: rgba(255,255,255,0.02);
-}
+      .tech-item i {
+        color: #ffbd39;
+      }
 
-.tech-title {
-  margin-bottom: 10px;
-  font-weight: 600;
-  color: rgba(255,255,255,0.92);
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
+      /* --- Fix About profile image (no white box) --- */
+      .about-mf .about-img {
+        background: transparent !important;
+        box-shadow: none !important;
+        padding: 0 !important;
+        width: auto !important;
+        height: auto !important;
+      }
 
-.tech-title i { color: #ffbd39; }
+      .profile-img {
+        width: 170px !important;
+        height: 170px !important;
+        border-radius: 50% !important;
+        object-fit: cover !important;
+        background: transparent !important;
+        box-shadow: none !important;
+        border: 0 !important;
+        display: block;
+      }
 
-.tech-items { display: flex; flex-wrap: wrap; gap: 8px 10px; }
+      /* ===== About text alignment ===== */
+      .about-text {
+        max-width: 720px;
+      }
 
-.tech-item {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 10px;
-  border-radius: 999px;
-  border: 1px solid rgba(255,255,255,0.10);
-  color: rgba(255,255,255,0.78);
-  font-size: 13px;
-  background: rgba(0,0,0,0.20);
-}
-/* --- Fix About profile image becoming huge --- */
-.about-mf .about-img{
-  background: transparent !important;
-  box-shadow: none !important;
-  padding: 0 !important;
-  width: auto !important;
-  height: auto !important;
-}
+      .about-text p {
+        text-align: left;
+        line-height: 1.8;
+        letter-spacing: 0.2px;
+        margin-bottom: 22px;
+        color: rgba(255, 255, 255, 0.78);
+        font-size: 15.5px;
+      }
 
-/* lock the image size */
-.profile-img{
-  width: 170px !important;     /* change to 150–200 if you want */
-  height: 170px !important;
-  border-radius: 50% !important;
-  object-fit: cover !important;
-  background: transparent !important;
-  box-shadow: none !important;
-  border: 0 !important;
-  display: block;
-}
+      #about-section h2 {
+        margin-bottom: 20px;
+      }
 
-/* ===== About text alignment ===== */
-.about-text{
-  max-width: 720px;                 /* prevents ultra-wide lines */
-}
+      #about-section .big {
+        opacity: 0.05;
+      }
 
-.about-text p{
-  text-align: left;                 /* clean professional alignment */
-  line-height: 1.8;                 /* readability */
-  letter-spacing: 0.2px;
-  margin-bottom: 22px;              /* spacing between paragraphs */
-  color: rgba(255,255,255,0.78);
-  font-size: 15.5px;
-}
+      .highlight {
+        color: #ffbd39;
+        font-weight: 600;
+      }
 
-/* Headings clarity */
-#about-section h2{
-  margin-bottom: 20px;
-}
+      /* ===== Project zoom effect ===== */
+      .zoom-effect {
+        overflow: hidden;
+        transition: transform 0.3s ease-out;
+      }
 
-/* Prevent background "About" text overlap */
-#about-section .big{
-  opacity: 0.05;
-}
+      .zoom-effect:hover {
+        transform: scale(1.1);
+      }
 
+      /* =========================================================
+         ✅ RESPONSIVE + ALIGNMENT FIXES (HOME + ABOUT + PROJECTS)
+         ========================================================= */
 
-.highlight{
-  color: #ffbd39;
-  font-weight: 600;
-}
+      /* Home/Hero fill screen on desktop */
+      #home-section,
+      #home-section .home-slider,
+      #home-section .slider-item {
+        height: 100vh !important;
+        min-height: 100vh !important;
+        overflow: hidden;
+      }
 
+      /* Desktop image panel */
+      #home-section .one-third.js-fullheight.img {
+        min-height: 100vh !important;
+        max-width: 45% !important;
+        background-size: contain !important;
+        background-position: center 50% !important;
+        background-repeat: no-repeat !important;
+      }
 
-.tech-item i { color: #ffbd39; }
+      /* Keep hero text centered vertically */
+      #home-section .slider-text {
+        align-items: center !important;
+      }
 
+      /* Prevent navbar overlap */
+      #home-section .slider-item .container {
+        padding-top: 90px;
+        padding-bottom: 40px;
+      }
 
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
+      /* Responsive typography */
+      #home-section h1 {
+        font-size: clamp(32px, 6vw, 56px);
+        line-height: 1.08;
+      }
+      #home-section h2 {
+        font-size: clamp(18px, 3.8vw, 26px);
+      }
+      #typing-animation {
+        font-size: clamp(18px, 4vw, 30px);
+      }
 
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
+      /* ✅ Tablet/Mobile: stack layout cleanly (no overlap) */
+      @media (max-width: 991.98px) {
+        #home-section,
+        #home-section .home-slider,
+        #home-section .slider-item,
+        #home-section .js-fullheight {
+          height: auto !important;
+          min-height: 100svh !important;
+        }
 
+        #home-section .slider-text {
+          flex-direction: column !important;
+          justify-content: center !important;
+          align-items: center !important;
+          text-align: center;
+          padding-bottom: 20px;
+        }
 
-/* project image zoom effect */
+        #home-section .one-third {
+          order: 1 !important;
+          width: 100% !important;
+          max-width: 520px !important;
+          margin: 0 auto 18px auto !important;
+          min-height: 320px !important;
+          height: 320px !important;
+          background-size: cover !important;
+          background-position: center top !important;
+          border-radius: 14px;
+        }
 
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
+        #home-section .one-forth {
+          order: 2 !important;
+          width: 100% !important;
+          justify-content: center !important;
+        }
 
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
+        #home-section .text {
+          width: 100%;
+          max-width: 680px;
+          padding: 0 16px;
+        }
 
-</style>
+        #home-section .text p {
+          display: flex;
+          flex-wrap: wrap;
+          gap: 10px;
+          justify-content: center;
+        }
 
+        /* prevents cutting on narrow screens */
+        #typing-animation {
+          white-space: normal;
+        }
+      }
 
+      /* ✅ About: stack columns */
+      @media (max-width: 767.98px) {
+        #about-section .col-md-6.col-lg-5,
+        #about-section .col-md-6.col-lg-7 {
+          flex: 0 0 100%;
+          max-width: 100%;
+        }
+
+        #about-section .img-about {
+          margin-bottom: 28px;
+        }
+
+        #about-section .about-img {
+          display: flex;
+          justify-content: center;
+        }
+
+        .tech-item {
+          font-size: 12.5px;
+          padding: 6px 10px;
+        }
+      }
+
+      /* ✅ Projects: ensure cards don't overflow on very small widths */
+      @media (max-width: 575.98px) {
+        .blog-entry .text {
+          padding-left: 10px;
+          padding-right: 10px;
+        }
+      }
+    </style>
   </head>
+
   <body data-spy="scroll" data-target=".site-navbar-target" data-offset="300">
-	  
-	  
     <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">Shashidhar Reddy Ananthula</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
+      <div class="container">
+        <a class="navbar-brand" href="index.html">Shashidhar Reddy Ananthula</a>
 
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/main-bg1.png);">
-	          	 <div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Shashidhar Reddy Ananthula</span></h1>
+        <button
+          id="navToggleBtn"
+          class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle"
+          type="button"
+          data-toggle="collapse"
+          data-target="#ftco-nav"
+          aria-controls="ftco-nav"
+          aria-expanded="false"
+          aria-label="Toggle navigation"
+        >
+          <span class="oi oi-menu"></span> Menu
+        </button>
 
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
+        <div class="collapse navbar-collapse" id="ftco-nav">
+          <!-- Mobile-only close header -->
+          <div class="nav-close">
+            <span class="nav-close-title">Menu</span>
+            <button type="button" id="navCloseBtn" class="nav-close-btn" aria-label="Close menu">
+              <i class="fa-solid fa-xmark"></i>
+            </button>
+          </div>
 
-						<script>
+          <ul class="navbar-nav nav ml-auto">
+            <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
+            <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
+            <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
+            <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
+            <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
 
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
+    <!-- =======================
+         HOME
+    ======================== -->
+    <section id="home-section" class="hero">
+      <div class="home-slider owl-carousel">
+        <div class="slider-item">
+          <div class="overlay"></div>
+          <div class="container">
+            <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
+              <div class="one-third js-fullheight order-md-last img" style="background-image: url(images/main-bg1.png);">
+                <div class="overlay"></div>
+              </div>
 
-						// Create an array of typing text
+              <div class="one-forth d-flex align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
+                <div class="text">
+                  <span class="subheading">Hello!</span>
+                  <h1 class="mb-4 mt-3">I'm <span>Shashidhar Reddy Ananthula</span></h1>
+
+                  <span id="typing-animation"></span>
+
+                  <script>
+						const typingAnimationElement = document.getElementById("typing-animation");
 						const typingTexts = [
-						'Software Engineer  ',
-						'Backend Developer ',
-						'AI Engineer',
-						'Machine Learning Engineer',
-						'Full Stack Software Engineer',
-						'Data Scientist',
-						'Student @ CU Boulder   ',
+							"Software Engineer  ",
+							"Backend Developer ",
+							"AI Engineer",
+							"Machine Learning Engineer",
+							"Full Stack Software Engineer",
+							"Data Scientist",
+							"Student @ CU Boulder   ",
 						];
 
-						// Create a function to display the typing animation for a given text
+						let textIndex = 0;
+
 						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
+							typingAnimationElement.textContent = "";
+
+							for (let i = 0; i < text.length; i++) {
 							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 200); // Increase the delay to slow down the typing animation
+								typingAnimationElement.textContent += text[i];
+							}, i * 200);   // ✅ same speed as your original code
+							}
+
+							setTimeout(() => {
+							textIndex = (textIndex + 1) % typingTexts.length;
+							playTypingAnimation(typingTexts[textIndex]);
+							}, text.length * 200 + 1200);  // ✅ same delay + small pause
 						}
 
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 200);
-						}
-
-						// Start the typing animation loop
 						playTypingAnimation(typingTexts[0]);
+				  </script>
 
-						</script>
 
-						<br>
-						<br>
-			            <h2>A Full Stack Software Engineer</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-						<!-- <br> -->
-			            <p><a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/" class="btn btn-primary py-3 px-4">LinkedIn</a> 
-							<a href="https://github.com/shashidhar-1010" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p>
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
+                  <br /><br />
+                  <h2>A Full Stack Software Engineer</h2>
+
+                  <p>
+                    <a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/" class="btn btn-primary py-3 px-4">LinkedIn</a>
+                    <a href="https://github.com/shashidhar-1010" class="btn btn-white btn-outline-white py-3 px-4">My works</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-
-
+    <!-- =======================
+         ABOUT
+    ======================== -->
     <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-				<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-									  <div class="about-img">
-										<img src="images/about-me1.png" class="profile-img" alt="">
-									  </div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-									  <div class="about-info">
-										<p><span class="title-s"><strong>Name:</strong>&nbsp; </span> <span>Shashidhar Reddy Ananthula</span></p>
+      <div class="container">
+        <div class="row d-flex align-items-stretch">
+          <div class="col-md-6 col-lg-5 d-flex">
+            <div class="img-about img d-flex align-items-stretch">
+              <div class="overlay">
+                <div class="row">
+                  <div class="col-sm-6 col-md-5">
+                    <div class="about-img">
+                      <img src="images/about-me1.png" class="profile-img" alt="Shashidhar Reddy Ananthula profile photo" />
+                    </div>
+                  </div>
 
-										
-										<!-- <p><span class="title-s">Job Role: </span> <span>Senior Data Analyst</span></p>
-										<p><span class="title-s">Experience: </span> <span>5 Years 3 Months</span></p> -->
-										<p><span class="title-s"><strong>Address:</strong>&nbsp; </span> <span>Boulder, Colorado, USA</span></p>
-									  </div>
-									</div>
-								  </div>
+                  <div class="col-sm-6 col-md-7">
+                    <div class="about-info">
+                      <p><span class="title-s"><strong>Name:</strong>&nbsp;</span> <span>Shashidhar Reddy Ananthula</span></p>
+                      <p><span class="title-s"><strong>Address:</strong>&nbsp;</span> <span>Boulder, Colorado, USA</span></p>
+                    </div>
+                  </div>
+                </div>
 
-								<!-- <div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>JAVA</span> <span class="pull-right">95%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>SPRING BOOT</span> <span class="pull-right">95%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%" aria-valuenow="95" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>PYTHON</span> <span class="pull-right">90%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>HTML,CSS,JAVASCRIPT,REACT,SOCKET.IO</span> <span class="pull-right">90%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>SQL,POSTGRES & MONGODB</span> <span class="pull-right">88%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-									
-									<span>ML, DL and GEN-AI</span> <span class="pull-right">90%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
+                <div class="tech-mf mt-4">
+                  <p class="title-s">Technical Expertise</p>
 
-									<span>DevOps and Cloud</span> <span class="pull-right">90%</span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-								</div> -->
+                  <div class="tech-grid">
+                    <div class="tech-block">
+                      <p class="tech-title"><i class="fa-solid fa-code"></i> Languages</p>
+                      <div class="tech-items">
+                        <span class="tech-item"><i class="fa-brands fa-java"></i> Java</span>
+                        <span class="tech-item"><i class="fa-brands fa-python"></i> Python</span>
+                        <span class="tech-item"><i class="fa-solid fa-code"></i> C++</span>
+                        <span class="tech-item"><i class="fa-brands fa-js"></i> JavaScript</span>
+                        <span class="tech-item"><i class="fa-solid fa-database"></i> SQL</span>
+                      </div>
+                    </div>
 
-								<!-- ===== Technical Expertise (Icons) - Left Column ===== -->
-								<div class="tech-mf mt-4">
-								<p class="title-s">Technical Expertise</p>
+                    <div class="tech-block">
+                      <p class="tech-title"><i class="fa-solid fa-cloud"></i> Cloud & DevOps</p>
+                      <div class="tech-items">
+                        <span class="tech-item"><i class="fa-brands fa-github"></i> Git/GitHub</span>
+                        <span class="tech-item"><i class="fa-brands fa-docker"></i> Docker</span>
+                        <span class="tech-item"><i class="fa-solid fa-network-wired"></i> Kubernetes</span>
+                        <span class="tech-item"><i class="fa-solid fa-gear"></i> CI/CD (Jenkins)</span>
+                        <span class="tech-item"><i class="fa-brands fa-aws"></i> AWS</span>
+                        <span class="tech-item"><i class="fa-brands fa-google"></i> Google Cloud</span>
+                        <span class="tech-item"><i class="fa-solid fa-vial"></i> Unit Testing</span>
+                        <span class="tech-item"><i class="fa-solid fa-vial"></i> JUnit</span>
+                      </div>
+                    </div>
 
-									<div class="tech-grid">
+                    <div class="tech-block">
+                      <p class="tech-title"><i class="fa-solid fa-server"></i> Backend</p>
+                      <div class="tech-items">
+                        <span class="tech-item"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
+                        <span class="tech-item"><i class="fa-solid fa-flask"></i> Flask</span>
+                        <span class="tech-item"><i class="fa-brands fa-node-js"></i> Node.js</span>
+                        <span class="tech-item"><i class="fa-solid fa-link"></i> REST APIs</span>
+                        <span class="tech-item"><i class="fa-solid fa-diagram-project"></i> Microservices</span>
+                        <span class="tech-item"><i class="fa-solid fa-bolt"></i> Socket.IO</span>
+                      </div>
+                    </div>
 
-										<div class="tech-block">
-										<p class="tech-title"><i class="fa-solid fa-code"></i> Languages</p>
-											<div class="tech-items">
-												<span class="tech-item"><i class="fa-brands fa-java"></i> Java</span>
-												<span class="tech-item"><i class="fa-brands fa-python"></i> Python</span>
-												<span class="tech-item"><i class="fa-solid fa-code"></i> C++</span>
-												<span class="tech-item"><i class="fa-brands fa-js"></i> JavaScript</span>
+                    <div class="tech-block">
+                      <p class="tech-title"><i class="fa-solid fa-desktop"></i> Frontend</p>
+                      <div class="tech-items">
+                        <span class="tech-item"><i class="fa-brands fa-react"></i> React.js</span>
+                        <span class="tech-item"><i class="fa-solid fa-layer-group"></i> Next.js</span>
+                        <span class="tech-item"><i class="fa-solid fa-code"></i> TypeScript</span>
+                        <span class="tech-item"><i class="fa-brands fa-html5"></i> HTML</span>
+                        <span class="tech-item"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+                        <span class="tech-item"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+                      </div>
+                    </div>
 
-												
-												<span class="tech-item"><i class="fa-solid fa-database"></i> SQL</span>
-											</div>
-											</div>
+                    <div class="tech-block">
+                      <p class="tech-title"><i class="fa-solid fa-database"></i> Databases & Caching</p>
+                      <div class="tech-items">
+                        <span class="tech-item"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+                        <span class="tech-item"><i class="fa-solid fa-database"></i> MySQL</span>
+                        <span class="tech-item"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+                        <span class="tech-item"><i class="fa-solid fa-cubes"></i> VectorDB</span>
+                        <span class="tech-item"><i class="fa-solid fa-bolt"></i> Redis</span>
+                        <span class="tech-item"><i class="fa-solid fa-magnifying-glass"></i> Indexing/Queries</span>
+                      </div>
+                    </div>
 
-											<div class="tech-block">
-											<p class="tech-title"><i class="fa-solid fa-cloud"></i> Cloud & DevOps</p>
-											<div class="tech-items">
-												<span class="tech-item"><i class="fa-brands fa-github"></i> Git/GitHub</span>
-												<span class="tech-item"><i class="fa-brands fa-docker"></i> Docker</span>
-												<span class="tech-item"><i class="fa-solid fa-network-wired"></i> Kubernetes</span>
-												<span class="tech-item"><i class="fa-solid fa-gear"></i> CI/CD (Jenkins)</span>
-												<span class="tech-item"><i class="fa-brands fa-aws"></i> AWS</span>
-												<span class="tech-item"><i class="fa-brands fa-google"></i> Google Cloud</span>
-												<span class="tech-item"><i class="fa-solid fa-vial"></i> Unit Testing</span>
-												<span class="tech-item"><i class="fa-solid fa-vial"></i> JUnit</span>
+                    <div class="tech-block">
+                      <p class="tech-title"><i class="fa-solid fa-brain"></i> AI / ML / GenAI</p>
+                      <div class="tech-items">
+                        <span class="tech-item"><i class="fa-solid fa-microchip"></i> TensorFlow</span>
+                        <span class="tech-item"><i class="fa-solid fa-microchip"></i> PyTorch</span>
+                        <span class="tech-item"><i class="fa-solid fa-chart-line"></i> Scikit-learn</span>
+                        <span class="tech-item"><i class="fa-solid fa-table"></i> Pandas</span>
+                        <span class="tech-item"><i class="fa-solid fa-calculator"></i> NumPy</span>
+                        <span class="tech-item"><i class="fa-solid fa-comments"></i> LangChain</span>
+                        <span class="tech-item"><i class="fa-solid fa-diagram-project"></i> LangGraph</span>
+                        <span class="tech-item"><i class="fa-solid fa-brain"></i> Transformers</span>
+                        <span class="tech-item"><i class="fa-solid fa-magnifying-glass"></i> RAG</span>
+                        <span class="tech-item"><i class="fa-solid fa-link"></i> FastAPI</span>
+                        <span class="tech-item"><i class="fa-solid fa-wand-magic-sparkles"></i> Agentic AI</span>
+                        <span class="tech-item"><i class="fa-solid fa-diagram-project"></i> MCP</span>
+                      </div>
+                    </div>
 
-											</div>
-											</div>
+                    <div class="tech-block">
+                      <p class="tech-title"><i class="fa-solid fa-wave-square"></i> Streaming & Big Data</p>
+                      <div class="tech-items">
+                        <span class="tech-item"><i class="fa-solid fa-radio"></i> Kafka</span>
+                        <span class="tech-item"><i class="fa-solid fa-bolt"></i> Spark</span>
+                        <span class="tech-item"><i class="fa-solid fa-hard-drive"></i> Hadoop</span>
+                        <span class="tech-item"><i class="fa-solid fa-layer-group"></i> Hive</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- overlay -->
+            </div>
+          </div>
 
-											<div class="tech-block">
-											<p class="tech-title"><i class="fa-solid fa-server"></i> Backend</p>
-											<div class="tech-items">
-												<span class="tech-item"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
-												<span class="tech-item"><i class="fa-solid fa-flask"></i> Flask</span>
-												<span class="tech-item"><i class="fa-brands fa-node-js"></i> Node.js</span>
-												<span class="tech-item"><i class="fa-solid fa-link"></i> REST APIs</span>
-												<span class="tech-item"><i class="fa-solid fa-diagram-project"></i> Microservices</span>
-												<span class="tech-item"><i class="fa-solid fa-bolt"></i> Socket.IO</span>
+          <div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
+            <div class="row justify-content-start pb-3">
+              <div class="col-md-12 heading-section ftco-animate">
+                <h1 class="big">About</h1>
+                <h2 class="mb-4">About Me</h2>
 
-											</div>
-											</div>
+                <div class="about-text">
+                  <p>
+                    I am a highly driven <span class="highlight">Software Engineer</span> and
+                    <span class="highlight">AI-focused Computer Science graduate student</span> at the University of Colorado Boulder, maintaining a
+                    <span class="highlight">4.0 GPA</span>, with a strong foundation in building
+                    <span class="highlight">scalable, high-performance, and production-grade systems</span> across full-stack development, cloud
+                    infrastructure, and artificial intelligence. My experience spans architecting
+                    <span class="highlight">distributed web platforms</span>, designing <span class="highlight">microservice-based backends</span>, and
+                    deploying <span class="highlight">cloud-native applications</span> using modern DevOps practices. I have delivered measurable real-world
+                    impact through the systems I’ve built — from engineering <span class="highlight">Flask-based applications</span> that increased daily
+                    active users by <span class="highlight">95%</span>, to developing <span class="highlight">machine learning pipelines</span> achieving
+                    <span class="highlight">97% accuracy</span> and improving <span class="highlight">customer retention forecasting by 50%</span>. My technical
+                    expertise includes designing <span class="highlight">RESTful APIs</span>, <span class="highlight">microservices architectures</span>,
+                    <span class="highlight">real-time systems</span>, and <span class="highlight">data pipelines</span> using Java, Python, Spring Boot, Flask,
+                    React, Kafka, Redis, PostgreSQL, MongoDB, Docker, Kubernetes, AWS, and Google Cloud.
+                  </p>
 
-											<div class="tech-block">
-											<p class="tech-title"><i class="fa-solid fa-desktop"></i> Frontend</p>
-											<div class="tech-items">
-												<span class="tech-item"><i class="fa-brands fa-react"></i> React.js</span>
-												<span class="tech-item"><i class="fa-solid fa-layer-group"></i> Next.js</span>
-												<span class="tech-item"><i class="fa-solid fa-code"></i> TypeScript</span>
-												<span class="tech-item"><i class="fa-brands fa-html5"></i> HTML</span>
-												<span class="tech-item"><i class="fa-brands fa-css3-alt"></i> CSS</span>
-												<span class="tech-item"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
-											</div>
-											</div>
+                  <p>
+                    My core strength lies at the intersection of <span class="highlight">backend engineering</span>, <span class="highlight">AI/ML</span>, and
+                    <span class="highlight">distributed systems</span>. I have hands-on experience building intelligent platforms across
+                    <span class="highlight">machine learning</span>, <span class="highlight">deep learning</span>, and <span class="highlight">generative AI</span>
+                    — including <span class="highlight">multimodal systems</span> integrating <span class="highlight">large language models</span>, speech
+                    recognition, computer vision, <span class="highlight">RAG pipelines</span>, <span class="highlight">vector databases</span>, and
+                    <span class="highlight">agentic AI frameworks</span>. Through projects such as <span class="highlight">AI-powered productivity platforms</span>,
+                    <span class="highlight">healthcare AI systems</span>, and <span class="highlight">real-time communication applications</span>, I have
+                    consistently translated complex technical and business challenges into
+                    <span class="highlight">elegant, reliable, and scalable software solutions</span>. I approach engineering with a
+                    <span class="highlight">systems mindset</span>—prioritizing <span class="highlight">performance</span>, <span class="highlight">reliability</span>,
+                    <span class="highlight">maintainability</span>, and <span class="highlight">real-world value</span>—while continuously growing at the
+                    intersection of software systems and applied artificial intelligence.
+                  </p>
+                </div>
 
-											<div class="tech-block">
-											<p class="tech-title"><i class="fa-solid fa-database"></i> Databases & Caching</p>
-											<div class="tech-items">
-												<span class="tech-item"><i class="fa-solid fa-database"></i> PostgreSQL</span>
-												<span class="tech-item"><i class="fa-solid fa-database"></i> MySQL</span>
-												<span class="tech-item"><i class="fa-solid fa-leaf"></i> MongoDB</span>
-												<span class="tech-item"><i class="fa-solid fa-cubes"></i> VectorDB</span>
-												<span class="tech-item"><i class="fa-solid fa-bolt"></i> Redis</span>
-												<span class="tech-item"><i class="fa-solid fa-magnifying-glass"></i> Indexing/Queries</span>
-											</div>
-											</div>
+                <ul class="about-info mt-4 px-md-0 px-2">
+                  <li class="d-flex"><span>Education:</span> <span>Master's in Computer Science</span></li>
+                  <li class="d-flex"><span>Language:</span> <span>English, Hindi, Telugu</span></li>
+                  <li class="d-flex"><span>Interest:</span> <span>Playing Badminton, Listening to music</span></li>
+                </ul>
+              </div>
+            </div>
 
-											<div class="tech-block">
-											<p class="tech-title"><i class="fa-solid fa-brain"></i> AI / ML / GenAI</p>
-											<div class="tech-items">
-												<span class="tech-item"><i class="fa-solid fa-microchip"></i> TensorFlow</span>
-												<span class="tech-item"><i class="fa-solid fa-microchip"></i> PyTorch</span>
-												<span class="tech-item"><i class="fa-solid fa-chart-line"></i> Scikit-learn</span>
-												<span class="tech-item"><i class="fa-solid fa-table"></i> Pandas</span>
-												<span class="tech-item"><i class="fa-solid fa-calculator"></i> NumPy</span>
-												<span class="tech-item"><i class="fa-solid fa-comments"></i> LangChain</span>
-												<span class="tech-item"><i class="fa-solid fa-diagram-project"></i> LangGraph</span>
-												<span class="tech-item"><i class="fa-solid fa-brain"></i> Transformers</span>
-
-												<span class="tech-item"><i class="fa-solid fa-magnifying-glass"></i> RAG</span>
-												<span class="tech-item"><i class="fa-solid fa-link"></i> FastAPI</span>
-												<span class="tech-item"><i class="fa-solid fa-wand-magic-sparkles"></i> Agentic AI</span>
-												<span class="tech-item"><i class="fa-solid fa-diagram-project"></i> MCP</span>
-											</div>
-											</div>
-
-											<div class="tech-block">
-											<p class="tech-title"><i class="fa-solid fa-wave-square"></i> Streaming & Big Data</p>
-											<div class="tech-items">
-												<span class="tech-item"><i class="fa-solid fa-radio"></i> Kafka</span>
-												<span class="tech-item"><i class="fa-solid fa-bolt"></i> Spark</span>
-												<span class="tech-item"><i class="fa-solid fa-hard-drive"></i> Hadoop</span>
-												<span class="tech-item"><i class="fa-solid fa-layer-group"></i> Hive</span>
-											</div>
-										</div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-					
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-								
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-								
-								<!-- <p>Currently pursuing Master's in Computer Science at University of Colorado Boulder with a 4.0 GPA, bringing expertise in software development, machine learning, and AI. Demonstrated ability to build high-performance systems with proven results: developed ML models achieving 95% accuracy, architected web applications handling 50,000+ transactions per second, and implemented scalable cloud-native solutions. Proficient in Java, Python, Spring Boot, React.js, PyTorch, TensorFlow, and cloud platforms (AWS, GCP) with strong foundation in algorithms, data structures, and distributed system design.</p> -->
-								<!-- ===== Professional Skills Section ===== -->
-								<!-- ===== Professional Skills Section ===== -->
-								<div class="about-text">
-									<p>
-										I am a highly driven <span class="highlight">Software Engineer</span> and <span class="highlight">AI-focused Computer Science graduate student</span> at the University of Colorado Boulder, maintaining a <span class="highlight">4.0 GPA</span>, with a strong foundation in building <span class="highlight">scalable, high-performance, and production-grade systems</span> across full-stack development, cloud infrastructure, and artificial intelligence. My experience spans architecting <span class="highlight">distributed web platforms</span>, designing <span class="highlight">microservice-based backends</span>, and deploying <span class="highlight">cloud-native applications</span> using modern DevOps practices. I have delivered measurable real-world impact through the systems I’ve built — from engineering <span class="highlight">Flask-based applications</span> that increased daily active users by <span class="highlight">95%</span>, to developing <span class="highlight">machine learning pipelines</span> achieving <span class="highlight">97% accuracy</span> and improving <span class="highlight">customer retention forecasting by 50%</span>. My technical expertise includes designing <span class="highlight">RESTful APIs</span>, <span class="highlight">microservices architectures</span>, <span class="highlight">real-time systems</span>, and <span class="highlight">data pipelines</span> using Java, Python, Spring Boot, Flask, React, Kafka, Redis, PostgreSQL, MongoDB, Docker, Kubernetes, AWS, and Google Cloud.
-									</p>
-
-
-									<p>
-										My core strength lies at the intersection of <span class="highlight">backend engineering</span>, <span class="highlight">AI/ML</span>, and <span class="highlight">distributed systems</span>. I have hands-on experience building intelligent platforms across <span class="highlight">machine learning</span>, <span class="highlight">deep learning</span>, and <span class="highlight">generative AI</span> — including <span class="highlight">multimodal systems</span> integrating <span class="highlight">large language models</span>, speech recognition, computer vision, <span class="highlight">RAG pipelines</span>, <span class="highlight">vector databases</span>, and <span class="highlight">agentic AI frameworks</span>. Through projects such as <span class="highlight">AI-powered productivity platforms</span>, <span class="highlight">healthcare AI systems</span>, and <span class="highlight">real-time communication applications</span>, I have consistently translated complex technical and business challenges into <span class="highlight">elegant, reliable, and scalable software solutions</span>. I approach engineering with a <span class="highlight">systems mindset</span>—prioritizing <span class="highlight">performance</span>, <span class="highlight">reliability</span>, <span class="highlight">maintainability</span>, and <span class="highlight">real-world value</span>—while continuously growing at the intersection of software systems and applied artificial intelligence.
-									</p>
-
-								</div>
-
-
-
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<!-- <li class="d-flex"><span>Profile:</span> <span>Data Science &amp; Analytics</span></li>
-									<li class="d-flex"><span>Domain:</span> <span>Retail, Ecommerce, BFSI &amp; Digital Marketing</span></li> -->
-									<li class="d-flex"><span>Education:</span> <span>Master's in Computer Science</span></li>
-									<li class="d-flex"><span>Language:</span> <span>English, Hindi, Telugu</span></li>
-									<!-- <li class="d-flex"><span>BI Tools:</span> <span>Microsoft Power BI, Looker &amp; Tableau</span></li> -->
-									<!-- <li class="d-flex"><span>Other Skills:</span> <span>Cloud, PySpark, Excel, Git, JIRA, Google Analytics &amp; SEO</span></li> -->
-									<li class="d-flex"><span>Interest:</span> <span>Playing Badminton, Listening to music</span></li>
-									
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									<span class="number" data-number="10">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>
-								<p><a href="https://github.com/shashidhar-1010" class="btn btn-primary py-3 px-3">GITHUB</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
+            <div class="counter-wrap ftco-animate d-flex mt-md-3">
+              <div class="text">
+                <p class="mb-4">
+                  <span class="number" data-number="10">0</span> <span>+</span>
+                  <span>&nbsp; Projects completed</span>
+                </p>
+                <p><a href="https://github.com/shashidhar-1010" class="btn btn-primary py-3 px-3">GITHUB</a></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-
-
-	
+    <!-- =======================
+         RESUME
+    ======================== -->
     <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
+      <div class="container">
+        <div class="row justify-content-center pb-5">
           <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Resume</h1>
+            <h1 class="big big-2">Resume</h1>
             <h2 class="mb-4">Resume</h2>
-            <p>Software Engineer with strong foundations in distributed systems, backend development, machine learning, and Artificial Intelligence, with hands-on experience building and operating production-grade services on cloud platforms. Proven ability to design scalable, reliable systems, optimize performance, and deliver measurable impact in data- and AI-driven products.</p>
+            <p>
+              Software Engineer with strong foundations in distributed systems, backend development, machine learning, and Artificial Intelligence, with hands-on
+              experience building and operating production-grade services on cloud platforms. Proven ability to design scalable, reliable systems, optimize
+              performance, and deliver measurable impact in data- and AI-driven products.
+            </p>
           </div>
         </div>
 
-		<div class="row">
-			<h1 class="big-4">Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-		<div class="row">
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Sep 2025 - Dec 2025</span>
-						<h2>Software Engineering Intern</h2>
-						<span class="position">StateSimplify,</span>
-						<span class="mt-4">Oregon,USA</span>
-						<p class="mt-4">StateSimplify LLC is a technology-driven company based in Medford, Oregon, focused on building digital tools and software solutions that streamline user workflows and simplify complex online processes through intuitive product design, automation, and modern web technologies.
-							<ul>
-								<li> Designed an end-to-end ML regression system to predict contract award costs using structured, temporal, and textual data, integrating robust data ingestion and multimodal feature engineering (categorical features, dates, TF-IDF with dimensionality reduction).</li>
-								<li> Implemented model optimization and explainability using RandomizedSearchCV and SHAP, enabling interpretable predictions and reproducible inference through saved preprocessing pipelines, trained models, and unified prediction functions.</li>
-							</ul>
-						</p>
-					</div>
+        <div class="row">
+          <h1 class="big-4">Experience</h1>
+          <div class="underline"></div>
+        </div>
+        <br />
 
-				</div>
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">May 2025 - Aug 2025</span>
-						<h2>Software Development Intern</h2>
-						<span class="position">Truve,</span>
-						<span class="mt-4">Boulder,USA</span>
-						<p class="mt-4">TruveHealth is a Boulder County, Colorado-based wellness company from Longmont that focuses on natural healing through plants and adaptogens, combining ethical innovation with pharmaceutical techniques to provide high-quality health and wellness products. 
-							<ul>
-								<li>Built and deployed a scalable Flask-based web application with RESTful APIs and a responsive frontend, increasing daily active users by 95% through improved performance and usability.</li>
-								<li> Implemented and optimized machine learning models using TensorFlow, PyTorch, and Scikit-learn, achieving 97% accuracy across evaluation metrics and improving customer retention forecasting by 50%.</li>
-							</ul>
-						</p>
-					</div>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">Sep 2025 - Dec 2025</span>
+              <h2>Software Engineering Intern</h2>
+              <span class="position">StateSimplify,</span>
+              <span class="mt-4">Oregon,USA</span>
+              <p class="mt-4">
+                StateSimplify LLC is a technology-driven company based in Medford, Oregon, focused on building digital tools and software solutions that streamline
+                user workflows and simplify complex online processes through intuitive product design, automation, and modern web technologies.
+              </p>
+              <ul>
+                <li>
+                  Designed an end-to-end ML regression system to predict contract award costs using structured, temporal, and textual data, integrating robust data
+                  ingestion and multimodal feature engineering (categorical features, dates, TF-IDF with dimensionality reduction).
+                </li>
+                <li>
+                  Implemented model optimization and explainability using RandomizedSearchCV and SHAP, enabling interpretable predictions and reproducible inference
+                  through saved preprocessing pipelines, trained models, and unified prediction functions.
+                </li>
+              </ul>
+            </div>
+          </div>
 
-				</div>
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">May 2025 - Aug 2025</span>
+              <h2>Software Development Intern</h2>
+              <span class="position">Truve,</span>
+              <span class="mt-4">Boulder,USA</span>
+              <p class="mt-4">
+                TruveHealth is a Boulder County, Colorado-based wellness company from Longmont that focuses on natural healing through plants and adaptogens,
+                combining ethical innovation with pharmaceutical techniques to provide high-quality health and wellness products.
+              </p>
+              <ul>
+                <li>
+                  Built and deployed a scalable Flask-based web application with RESTful APIs and a responsive frontend, increasing daily active users by 95% through
+                  improved performance and usability.
+                </li>
+                <li>
+                  Implemented and optimized machine learning models using TensorFlow, PyTorch, and Scikit-learn, achieving 97% accuracy across evaluation metrics and
+                  improving customer retention forecasting by 50%.
+                </li>
+              </ul>
+            </div>
+          </div>
 
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">June 2024 - July 2024</span>
-						<h2>Artificial Intelligence and Machine Learning Intern</h2>
-						<span class="position">YBI Foundation,</span>
-						<span class="mt-4">Hyderabad,India</span>
-						<p class="mt-4">
-							<ul>
-								<li>Preprocessed and analyzed large datasets using Python (Pandas, NumPy), performing missing-value handling, outlier analysis, normalization, and correlation analysis to improve data quality.</li>
-								<li>Trainedandvalidated predictive models using train/test splits and k-fold cross-validation, achieving 91% accuracy and enabling reliable data-driven insights.</li>
-							</ul>
-						</p>
-					</div>
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">June 2024 - July 2024</span>
+              <h2>Artificial Intelligence and Machine Learning Intern</h2>
+              <span class="position">YBI Foundation,</span>
+              <span class="mt-4">Hyderabad,India</span>
+              <ul class="mt-4">
+                <li>
+                  Preprocessed and analyzed large datasets using Python (Pandas, NumPy), performing missing-value handling, outlier analysis, normalization, and
+                  correlation analysis to improve data quality.
+                </li>
+                <li>
+                  Trained and validated predictive models using train/test splits and k-fold cross-validation, achieving 91% accuracy and enabling reliable data-driven
+                  insights.
+                </li>
+              </ul>
+            </div>
+          </div>
 
-				</div>
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">Feb 2024 - April 2024</span>
+              <h2>Trainee Engineer</h2>
+              <span class="position">Publicis Sapient,</span>
+              <span class="mt-4">Delhi,India</span>
+              <p class="mt-4">
+                Publicis Sapient is a digital business transformation company with 20,000+ people worldwide that partners with global organizations to create
+                competitive advantage through Strategy and Consulting, Product, Experience, Engineering and Data capabilities.
+              </p>
+              <ul>
+                <li>
+                  Developed and maintained full-stack applications using Java (Spring Boot) and React, designing RESTful APIs and microservices with Hibernate and JPA
+                  to support high-throughput, low-latency distributed systems.
+                </li>
+                <li>
+                  Improved backend performance and scalability using Redis caching, Kafka-based asynchronous messaging, and optimized indexing across MySQL, PostgreSQL,
+                  and MongoDB.
+                </li>
+                <li>
+                  Deployed, scaled, and operated services on Google Cloud with Docker, Kubernetes, and CI/CD pipelines, contributing to system design decisions around
+                  scalability, fault tolerance, and reliability.
+                </li>
+              </ul>
+            </div>
+          </div>
 
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Feb 2024 - April 2024</span>
-						<h2>Trainee Engineer</h2>
-						<span class="position">Publicis Sapient,</span>
-						<span class="mt-4">Delhi,India</span>
-						<p class="mt-4">Publicis Sapient is a digital business transformation company with 20,000+ people worldwide that partners with global organizations to create competitive advantage through Strategy and Consulting, Product, Experience, Engineering and Data capabilities.
-							<ul>
-								<li> Developed and maintained full-stack applications using Java (Spring Boot) and React, designing RESTful APIs and microservices with Hibernate and JPA to support high-throughput, low-latency distributed systems.</li>
-								<li> Improved backend performance and scalability using Redis caching, Kafka-based asynchronous messaging, and optimized indexing across MySQL, PostgreSQL, and MongoDB.</li>
-								<li>Deployed, scaled, and operated services on Google Cloud with Docker, Kubernetes, and CI/CD pipelines, contributing to system design decisions around scalability, fault tolerance, and reliability.</li>
-							</ul>
-						</p>
-					</div>
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">Oct 2023 - Jan 2024</span>
+              <h2>Associate Analyst</h2>
+              <span class="position">GlobalLogic,</span>
+              <span class="mt-4">Hyderabad,India</span>
+              <p class="mt-4">
+                GlobalLogic, a Hitachi Group Company, is a full-lifecycle product development services leader that combines chip-to-cloud software engineering
+                expertise and vertical industry experience to help customers design, build, and deliver next-generation products and digital experiences.
+              </p>
+              <ul>
+                <li>
+                  Validated and categorized large datasets using Amazon SageMaker to generate high-quality training data for generative AI models, improving data
+                  accuracy to 90% and enhancing downstream model performance.
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
 
-				</div>
+        <br /><br />
 
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">Oct 2023 - Jan 2024</span>
-						<h2>Associate Analyst</h2>
-						<span class="position">GlobalLogic,</span>
-						<span class="mt-4">Hyderabad,India</span>
-						<p class="mt-4">GlobalLogic, a Hitachi Group Company, is a full-lifecycle product development services leader that combines chip-to-cloud software engineering expertise and vertical industry experience to help customers design, build, and deliver next-generation products and digital experiences. 
-							<ul>
-								<li> Validated and categorized large datasets using Amazon SageMaker to generate high-quality training data for generative AI models, improving data accuracy to 90% and enhancing downstream model performance</li>
-							</ul>
-						</p>
-					</div>
+        <div class="row">
+          <h1 class="big-4">Education</h1>
+          <div class="underline"></div>
+        </div>
+        <br />
 
-				</div>
-			</div>
+        <div class="row">
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">2024-2026</span>
+              <h2>Master of Science</h2>
+              <span class="position">University of Colorado Boulder</span>
+              <p class="mt-4">Grade: 4.0 Points</p>
+            </div>
+          </div>
 
-		<br>
-		<br>
+          <div class="col-md-6">
+            <div class="resume-wrap ftco-animate">
+              <span class="date">2019-2023</span>
+              <h2>Bachelor of Technology</h2>
+              <span class="position">SASTRA Deemed University</span>
+              <p class="mt-4">Grade: First class distinction.</p>
+            </div>
+          </div>
+        </div>
 
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-		
-			<div class="row">
-
-				<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2024-2026</span>
-    					<h2>Master of Science</h2>
-    					<span class="position">University of Colorado Boulder</span>
-    					<p class="mt-4">Grade: 4.0 Points</p>
-    				</div>
-				</div>
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2019-2023</span>
-    					<h2>Bachelor of Technology</h2>
-    					<span class="position">SASTRA Deemed University</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-    			</div>
-
-    			
-    		</div>
-
-    		<div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="https://drive.google.com/file/d/1jnJKE4XLJe9GZtpcB2Isdw373JAzFVt3/view?usp=sharing" class="btn btn-primary py-4 px-5">Download CV</a></p>
-    			</div>
-    		</div>
-    	</div>
+        <div class="row justify-content-center mt-5">
+          <div class="col-md-6 text-center ftco-animate">
+            <p>
+              <a href="https://drive.google.com/file/d/1jnJKE4XLJe9GZtpcB2Isdw373JAzFVt3/view?usp=sharing" class="btn btn-primary py-4 px-5">Download CV</a>
+            </p>
+          </div>
+        </div>
+      </div>
     </section>
 
-   
-
+    <!-- =======================
+         PROJECTS
+    ======================== -->
     <section class="ftco-section" id="project-section">
       <div class="container">
         <div class="row justify-content-center mb-5 pb-5">
@@ -771,129 +879,131 @@
             <h2 class="mb-4">Projects</h2>
           </div>
         </div>
+
         <div class="row d-flex">
           <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/shashidhar-1010/Email-AI" class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpg');">
-              </a>
+            <div class="blog-entry justify-content-end">
+              <a href="https://github.com/shashidhar-1010/Email-AI" class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpg');"> </a>
               <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/shashidhar-1010/Email-AI">GemMail-Gemini-powered email assistant — Java, Spring Boot, GeminiAPI, Chrome Extension APIs</a> </h3>
-                <p>Built an AI-powered email assistant using Google’s Gemini API with a full-stack architecture, deployed as both a browser extension and standalone web app, expanding usability across platforms. Reduced email drafting time by 80% (manual 5 min → AI-generated 1.5 min), demonstrating measurable productivity gains and real-world impact. Optimized Gemini API interaction layer with prompt engineering, response parsing, and backend enhancements, achieving sub-200ms latency while improving output accuracy and reducing irrelevant responses by 95%.</p>
+                <h3 class="heading">
+                  <a href="https://github.com/shashidhar-1010/Email-AI">GemMail-Gemini-powered email assistant — Java, Spring Boot, GeminiAPI, Chrome Extension APIs</a>
+                </h3>
+                <p>
+                  Built an AI-powered email assistant using Google’s Gemini API with a full-stack architecture, deployed as both a browser extension and standalone web
+                  app, expanding usability across platforms. Reduced email drafting time by 80% (manual 5 min → AI-generated 1.5 min), demonstrating measurable
+                  productivity gains and real-world impact. Optimized Gemini API interaction layer with prompt engineering, response parsing, and backend enhancements,
+                  achieving sub-200ms latency while improving output accuracy and reducing irrelevant responses by 95%.
+                </p>
               </div>
             </div>
           </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/shashidhar-1010/CureSyncAI" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
 
-                <h3 class="heading"><a href="https://github.com/shashidhar-1010/CureSyncAI"> CureSync-Intelligent Patient Care Platform : (Vision & Voice) — Python, Gradio, Llama, Whisper, ElevenLabs</a></h3>
-                <p>Architected end-to-end healthcare AI platform integrating 3 specialized models (Llama-4-Scout-17B, Whisper-Large-v3, ElevenLabs Turbo-v2) to deliver multimodal patient interaction capabilities with 95%+ accuracy in medical query processing. Engineered scalable voice-to-text pipeline using Whisper-Large-v3 model, processing audio streams with less than 2s latency and achieving 98.5% transcription accuracy for medical terminology. Developed intelligent medical image analysis system leveraging Llama-4-Scout vision model with base64 encoding to provide differential diagnosis and treatment recommendations from patient-uploaded images. Implemented cross-platform text-to-speech synthesis using ElevenLabs Turbo-v2 API with fallback mechanisms and optimized audio streaming for natural doctor-patient voice interactions.</p>
-              </div> 
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry justify-content-end">
+              <a href="https://github.com/shashidhar-1010/CureSyncAI" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpg');"> </a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading">
+                  <a href="https://github.com/shashidhar-1010/CureSyncAI">CureSync-Intelligent Patient Care Platform : (Vision & Voice) — Python, Gradio, Llama, Whisper, ElevenLabs</a>
+                </h3>
+                <p>
+                  Architected end-to-end healthcare AI platform integrating 3 specialized models (Llama-4-Scout-17B, Whisper-Large-v3, ElevenLabs Turbo-v2) to deliver
+                  multimodal patient interaction capabilities with 95%+ accuracy in medical query processing. Engineered scalable voice-to-text pipeline using
+                  Whisper-Large-v3 model, processing audio streams with less than 2s latency and achieving 98.5% transcription accuracy for medical terminology.
+                  Developed intelligent medical image analysis system leveraging Llama-4-Scout vision model with base64 encoding to provide differential diagnosis and
+                  treatment recommendations from patient-uploaded images. Implemented cross-platform text-to-speech synthesis using ElevenLabs Turbo-v2 API with fallback
+                  mechanisms and optimized audio streaming for natural doctor-patient voice interactions.
+                </p>
+              </div>
             </div>
           </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry">
-              <a href="https://github.com/shashidhar-1010/BuzzBuddy" class="block-20 zoom-effect" style="background-image: url('images/proj_3.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
 
-                <h3 class="heading"><a href="https://github.com/shashidhar-1010/BuzzBuddy">BuzzBuddy-Private Chatting Application — Next.js, Typescript, Socket.Io, kafka, Redis, Postgres</a></h3>
-                <p>Built a scalable real-time chat application using Socket.io, Kafka, Redis, and Postgres, achieving concurrent users with sub100ms latency and fault-tolerant message delivery. Implemented secure, modular authentication flows with NextAuth (Google OAuth, middleware, session handling), reducing auth-related failures by 90% while enabling smooth onboarding across group and private chat workflows.</p>
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry">
+              <a href="https://github.com/shashidhar-1010/BuzzBuddy" class="block-20 zoom-effect" style="background-image: url('images/proj_3.jpg');"> </a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading">
+                  <a href="https://github.com/shashidhar-1010/BuzzBuddy">BuzzBuddy-Private Chatting Application — Next.js, Typescript, Socket.Io, Kafka, Redis, Postgres</a>
+                </h3>
+                <p>
+                  Built a scalable real-time chat application using Socket.io, Kafka, Redis, and Postgres, achieving concurrent users with sub100ms latency and
+                  fault-tolerant message delivery. Implemented secure, modular authentication flows with NextAuth (Google OAuth, middleware, session handling), reducing
+                  auth-related failures by 90% while enabling smooth onboarding across group and private chat workflows.
+                </p>
               </div>
             </div>
           </div>
         </div>
-	<br>
-		
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">  
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/shashidhar-1010/ImageSegmentationUNET" class="block-20 zoom-effect" style="background-image: url('images/proj_4.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://github.com/shashidhar-1010/ImageSegmentationUNET">Water Bodies Segmentation on Sentinal-2 Satellite Images using UNET Architecture</a></h3>
-				  <p>Developed and implemented a UNET deep learning model for semantic image segmentation using Python and TensorFlow/PyTorch, achieving 90%+ pixel-wise accuracy and 0.82 IoU score on a dataset of 2,000+ high-resolution images. Built an end-to-end computer vision pipeline featuring encoder-decoder CNN architecture with skip connections, data preprocessing and augmentation techniques, and optimized training process.</p>
-				</div>
-			  </div>
-			</div>
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/shashidhar-1010/MedPredictAI" class="block-20 zoom-effect" style="background-image: url('images/proj_5.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-  
-				  <h3 class="heading"><a href="https://github.com/shashidhar-1010/MedPredictAI">MedPredict AI — Multi Disease Prediction Using Machine Learning</a></h3>
-				  <p>Developed MedPredict AI, a multi-disease prediction model using machine learning algorithms to provide accurate disease diagnostics with 95% accuracy. Collected, cleaned, and preprocessed medical datasets using Pandas, NumPy, and Scikit-learn for improved model accuracy. Implemented machine learning algorithms such as Logistic Regression, Random Forest, XGBoost, and Neural Networks to predict multiple diseases. Optimized model performance by tuning hyperparameters and feature selection, achieving high accuracy and low false-positive rates. Conducted model evaluation using metrics like accuracy, precision, recall, F1-score, and ROC-AUC to ensure reliable predictions. Developed a user-friendly interface for the model using Streamlit, enabling easy input of patient data and real-time predictions.</p>
-				</div>
-			  </div>
-			</div>
-		 </div>
-	  </div>
+
+        <br />
+
+        <div class="row d-flex justify-content-center">
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry justify-content-end">
+              <a href="https://github.com/shashidhar-1010/ImageSegmentationUNET" class="block-20 zoom-effect" style="background-image: url('images/proj_4.jpg');"> </a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading">
+                  <a href="https://github.com/shashidhar-1010/ImageSegmentationUNET">Water Bodies Segmentation on Sentinal-2 Satellite Images using UNET Architecture</a>
+                </h3>
+                <p>
+                  Developed and implemented a UNET deep learning model for semantic image segmentation using Python and TensorFlow/PyTorch, achieving 90%+ pixel-wise
+                  accuracy and 0.82 IoU score on a dataset of 2,000+ high-resolution images. Built an end-to-end computer vision pipeline featuring encoder-decoder CNN
+                  architecture with skip connections, data preprocessing and augmentation techniques, and optimized training process.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4 d-flex ftco-animate">
+            <div class="blog-entry justify-content-end">
+              <a href="https://github.com/shashidhar-1010/MedPredictAI" class="block-20 zoom-effect" style="background-image: url('images/proj_5.jpg');"> </a>
+              <div class="text mt-3 float-right d-block">
+                <h3 class="heading">
+                  <a href="https://github.com/shashidhar-1010/MedPredictAI">MedPredict AI — Multi Disease Prediction Using Machine Learning</a>
+                </h3>
+                <p>
+                  Developed MedPredict AI, a multi-disease prediction model using machine learning algorithms to provide accurate disease diagnostics with 95% accuracy.
+                  Collected, cleaned, and preprocessed medical datasets using Pandas, NumPy, and Scikit-learn for improved model accuracy. Implemented machine learning
+                  algorithms such as Logistic Regression, Random Forest, XGBoost, and Neural Networks to predict multiple diseases. Optimized model performance by
+                  tuning hyperparameters and feature selection, achieving high accuracy and low false-positive rates. Conducted model evaluation using metrics like
+                  accuracy, precision, recall, F1-score, and ROC-AUC to ensure reliable predictions. Developed a user-friendly interface for the model using Streamlit,
+                  enabling easy input of patient data and real-time predictions.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
 
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-      <!-- <div class="container">
-		<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="20">0</strong>
-                <span>Achievements</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="30">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="1000">0</strong>
-                <span>Mentored Students</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="500">0</strong>
-                <span>Cups of coffee</span>
-              </div>
+    <!-- =======================
+         HIRE ME / GITHUB
+    ======================== -->
+    <section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
+      <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg);">
+        <div class="row justify-content-center">
+          <div class="col-md-7 ftco-animate text-center">
+            <h2>More projects on <span>Github</span></h2>
+            <div class="heading">
+              <h4>
+                I thrive on transforming complex business challenges into elegant, scalable solutions by bridging the gap between user needs and technical
+                implementation. From crafting intuitive front-end experiences to architecting robust backend systems, I find fulfillment in building end-to-end
+                applications that not only solve real-world problems but also unlock actionable insights from data. My passion lies in turning abstract requirements
+                into tangible software that drives business value and enhances user experiences.
+              </h4>
+              <br />
+              <p><a href="https://github.com/shashidhar-1010" class="btn btn-primary py-3 px-5">GitHub</a></p>
             </div>
           </div>
         </div>
-      </div>  -->
-	
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>More projects on<span> Github  </span> </h2>
-						<div class="heading"> <h4>I thrive on transforming complex business challenges into elegant, scalable solutions by bridging the gap between user needs and technical implementation. From crafting intuitive front-end experiences to architecting robust backend systems, I find fulfillment in building end-to-end applications that not only solve real-world problems but also unlock actionable insights from data. My passion lies in turning abstract requirements into tangible software that drives business value and enhances user experiences.</h4>
-						<br>
-						<p><a href="https://github.com/shashidhar-1010" class="btn btn-primary py-3 px-5">GitHub</a></p>
-						</div>
-					</div>
-				</div>
-			<!-- </div> -->
-		</div>
-	</section>
+      </div>
+    </section>
 
-
-
+    <!-- =======================
+         CONTACT
+    ======================== -->
     <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
       <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
+        <div class="row justify-content-center mb-5 pb-3">
           <div class="col-md-7 heading-section text-center ftco-animate">
             <h1 class="big big-2">Contact</h1>
             <h2 class="mb-4">Contact Me</h2>
@@ -903,94 +1013,184 @@
 
         <div class="row d-flex contact-info mb-5">
           <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Colorado, USA</p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://0101010101">+ 1 303-931-0681</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:info@yoursite.com">shashi.reddy7765@gmail.com</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="https://drive.google.com/file/d/1jnJKE4XLJe9GZtpcB2Isdw373JAzFVt3/view?usp=sharing">resumelink</a></p>
-	          </div>
+            <div class="align-self-stretch box p-4 text-center">
+              <div class="icon d-flex align-items-center justify-content-center">
+                <span class="icon-map-signs"></span>
+              </div>
+              <h3 class="mb-4">Address</h3>
+              <p>Colorado, USA</p>
+            </div>
           </div>
 
-		  <div class="container">
-			<br>
-			<br>
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/"><span class="icon-linkedin"></span></a></li>  
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/"><span class="icon-twitter"></span></a></li>
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/"><span class="icon-facebook"></span></a></li>
-				      <li class="ftco-animate"><a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/"><span class="icon-instagram"></span></a></li>
-					</ul>
-				<br>
-		   </div>
-   </div>
- </section>
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+            <div class="align-self-stretch box p-4 text-center">
+              <div class="icon d-flex align-items-center justify-content-center">
+                <span class="icon-phone2"></span>
+              </div>
+              <h3 class="mb-4">Contact Number</h3>
+              <p><a href="tel://13039310681">+ 1 303-931-0681</a></p>
+            </div>
+          </div>
 
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+            <div class="align-self-stretch box p-4 text-center">
+              <div class="icon d-flex align-items-center justify-content-center">
+                <span class="icon-paper-plane"></span>
+              </div>
+              <h3 class="mb-4">Email Address</h3>
+              <p><a href="mailto:shashi.reddy7765@gmail.com">shashi.reddy7765@gmail.com</a></p>
+            </div>
+          </div>
 
- 
-	
+          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
+            <div class="align-self-stretch box p-4 text-center">
+              <div class="icon d-flex align-items-center justify-content-center">
+                <span class="icon-globe"></span>
+              </div>
+              <h3 class="mb-4">Download Resume</h3>
+              <p><a href="https://drive.google.com/file/d/1jnJKE4XLJe9GZtpcB2Isdw373JAzFVt3/view?usp=sharing">resumelink</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <br /><br /><br />
+          <ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
+            <li class="ftco-animate normal-txt">Find me on</li>
+            <li class="ftco-animate">
+              <a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/"><span class="icon-linkedin"></span></a>
+            </li>
+            <li class="ftco-animate">
+              <a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/"><span class="icon-twitter"></span></a>
+            </li>
+            <li class="ftco-animate">
+              <a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/"><span class="icon-facebook"></span></a>
+            </li>
+            <li class="ftco-animate">
+              <a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/"><span class="icon-instagram"></span></a>
+            </li>
+          </ul>
+          <br />
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================
+         FOOTER
+    ======================== -->
     <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
-  
-			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by <a href="https://colorlib.com" target="_blank">Colorlib</a>
-	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-			</div>
-		  </div>
-		</div>
-	  </footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-12 text-center">
+            <p>
+              Copyright &copy;<script>
+                document.write(new Date().getFullYear());
+              </script>
+              All rights reserved | This template is made with <i class="icon-heart color-danger" aria-hidden="true"></i> by
+              <a href="https://colorlib.com" target="_blank" rel="noopener noreferrer">Colorlib</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </footer>
 
+    <!-- loader -->
+    <div id="ftco-loader" class="show fullscreen">
+      <svg class="circular" width="48px" height="48px">
+        <circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee" />
+        <circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00" />
+      </svg>
+    </div>
 
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
+    <script src="js/jquery.min.js"></script>
+    <script src="js/jquery-migrate-3.0.1.min.js"></script>
+    <script src="js/popper.min.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+    <script src="js/jquery.easing.1.3.js"></script>
+    <script src="js/jquery.waypoints.min.js"></script>
+    <script src="js/jquery.stellar.min.js"></script>
+    <script src="js/owl.carousel.min.js"></script>
+    <script src="js/jquery.magnific-popup.min.js"></script>
+    <script src="js/aos.js"></script>
+    <script src="js/jquery.animateNumber.min.js"></script>
+    <script src="js/scrollax.min.js"></script>
 
+    <script src="js/main.js"></script>
 
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-  
-  <script src="js/main.js"></script>
-    
+    <!-- ✅ Industry-standard mobile nav behavior: close button, close on link click, ESC key, lock scroll -->
+    <script>
+      (function () {
+        const nav = document.getElementById("ftco-nav");
+        const toggleBtn = document.getElementById("navToggleBtn");
+        const closeBtn = document.getElementById("navCloseBtn");
+        if (!nav || !toggleBtn) return;
+
+        function isOpen() {
+          return nav.classList.contains("show");
+        }
+
+        function openNav() {
+          if (!isOpen()) {
+            toggleBtn.click(); // use bootstrap collapse behavior
+          }
+        }
+
+        function closeNav() {
+          if (isOpen()) {
+            toggleBtn.click();
+          }
+        }
+
+        // Lock scroll when menu opens on mobile
+        $(nav).on("shown.bs.collapse", function () {
+          document.body.classList.add("nav-open");
+          toggleBtn.setAttribute("aria-expanded", "true");
+        });
+
+        $(nav).on("hidden.bs.collapse", function () {
+          document.body.classList.remove("nav-open");
+          toggleBtn.setAttribute("aria-expanded", "false");
+        });
+
+        // Close button inside menu
+        if (closeBtn) {
+          closeBtn.addEventListener("click", closeNav);
+        }
+
+        // Close menu when a nav link is clicked (mobile)
+        nav.addEventListener("click", function (e) {
+          const link = e.target.closest("a.nav-link");
+          if (!link) return;
+
+          // Only auto-close on mobile
+          if (window.matchMedia("(max-width: 991.98px)").matches) {
+            closeNav();
+          }
+        });
+
+        // Close on ESC
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") closeNav();
+        });
+
+        // Close if user clicks outside the menu (mobile)
+        document.addEventListener("click", function (e) {
+          if (!window.matchMedia("(max-width: 991.98px)").matches) return;
+          if (!isOpen()) return;
+
+          const clickedInsideNav = e.target.closest("#ftco-navbar");
+          if (!clickedInsideNav) {
+            closeNav();
+          }
+        });
+
+        // Safety: if resized to desktop, ensure body unlocks
+        window.addEventListener("resize", function () {
+          if (!window.matchMedia("(max-width: 991.98px)").matches) {
+            document.body.classList.remove("nav-open");
+          }
+        });
+      })();
+    </script>
   </body>
 </html>

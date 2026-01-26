@@ -58,14 +58,31 @@
   background-color: #ffbd39;
 }
 
-#home-section .one-third.js-fullheight.img {
+/* #home-section .one-third.js-fullheight.img {
   min-height: 420px !important;
   max-width: 45% !important;
   background-size: contain !important;
   background-position: center 30% !important;
   background-repeat: no-repeat !important;
+} */
+
+#home-section .one-third.js-fullheight.img {
+  min-height: 100vh !important;
+  max-width: 45% !important;
+  background-size: contain !important;
+  background-position: center 50% !important;
+  background-repeat: no-repeat !important;
 }
 
+
+/* Make Home/Hero always fill the full screen */
+#home-section,
+#home-section .home-slider,
+#home-section .slider-item,
+#home-section .js-fullheight {
+  height: 100vh !important;
+  min-height: 100vh !important;
+}
 
 
 /* Animation styles */
@@ -328,8 +345,11 @@
 						// Create an array of typing text
 						const typingTexts = [
 						'Software Engineer  ',
-						'AI/ML Engineer  ',
 						'Backend Developer ',
+						'AI Engineer',
+						'Machine Learning Engineer',
+						'Full Stack Software Engineer',
+						'Data Scientist',
 						'Student @ CU Boulder   ',
 						];
 
@@ -356,7 +376,7 @@
 
 						<br>
 						<br>
-			            <h2>A Full Stack Software Development Engineer</h2>
+			            <h2>A Full Stack Software Engineer</h2>
 						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
 						<!-- <br> -->
 			            <p><a href="https://www.linkedin.com/in/shashidhar-reddy-ananthula/" class="btn btn-primary py-3 px-4">LinkedIn</a> 

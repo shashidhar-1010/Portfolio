@@ -21,6 +21,8 @@
     <link rel="stylesheet" href="css/flaticon.css">
     <link rel="stylesheet" href="css/icomoon.css">
     <link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
 
 
 
@@ -56,6 +58,15 @@
   background-color: #ffbd39;
 }
 
+#home-section .one-third.js-fullheight.img {
+  min-height: 420px !important;
+  max-width: 45% !important;
+  background-size: contain !important;
+  background-position: center 30% !important;
+  background-repeat: no-repeat !important;
+}
+
+
 
 /* Animation styles */
 #typing-animation {
@@ -78,6 +89,164 @@
   background-color: #ccc;
   animation: typing-cursor 0.5s ease-in-out infinite;
 }
+
+/* ===== Technical Expertise (Icons) ===== */
+.tech-mf .title-s {
+  margin-bottom: 12px;
+}
+
+.tech-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+.tech-block {
+  padding: 12px 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 6px;
+  background: rgba(255,255,255,0.02);
+}
+
+.tech-title {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.92);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tech-title .icon {
+  font-size: 18px;
+  color: #ffbd39; /* same as your progress-bar color */
+}
+
+.tech-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+}
+
+.tech-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.10);
+  color: rgba(255,255,255,0.78);
+  font-size: 13px;
+  line-height: 1;
+  background: rgba(0,0,0,0.20);
+}
+
+.tech-item .icon {
+  font-size: 14px;
+  color: rgba(255,255,255,0.85);
+}
+
+.tech-item{
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tech-ico{
+  font-size: 14px;
+  color: #ffbd39; /* matches theme */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.tech-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+
+.tech-block {
+  padding: 12px;
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 6px;
+  background: rgba(255,255,255,0.02);
+}
+
+.tech-title {
+  margin-bottom: 10px;
+  font-weight: 600;
+  color: rgba(255,255,255,0.92);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tech-title i { color: #ffbd39; }
+
+.tech-items { display: flex; flex-wrap: wrap; gap: 8px 10px; }
+
+.tech-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  border-radius: 999px;
+  border: 1px solid rgba(255,255,255,0.10);
+  color: rgba(255,255,255,0.78);
+  font-size: 13px;
+  background: rgba(0,0,0,0.20);
+}
+/* --- Fix About profile image becoming huge --- */
+.about-mf .about-img{
+  background: transparent !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* lock the image size */
+.profile-img{
+  width: 170px !important;     /* change to 150–200 if you want */
+  height: 170px !important;
+  border-radius: 50% !important;
+  object-fit: cover !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  display: block;
+}
+
+/* ===== About text alignment ===== */
+.about-text{
+  max-width: 720px;                 /* prevents ultra-wide lines */
+}
+
+.about-text p{
+  text-align: left;                 /* clean professional alignment */
+  line-height: 1.8;                 /* readability */
+  letter-spacing: 0.2px;
+  margin-bottom: 22px;              /* spacing between paragraphs */
+  color: rgba(255,255,255,0.78);
+  font-size: 15.5px;
+}
+
+/* Headings clarity */
+#about-section h2{
+  margin-bottom: 20px;
+}
+
+/* Prevent background "About" text overlap */
+#about-section .big{
+  opacity: 0.05;
+}
+
+
+.highlight{
+  color: #ffbd39;
+  font-weight: 600;
+}
+
+
+.tech-item i { color: #ffbd39; }
+
 
 @keyframes typing {
   from {
@@ -140,7 +309,7 @@
 	      	<div class="overlay"></div>
 	         <div class="container">
 	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/main-bg.jpg);">
+	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/main-bg1.png);">
 	          	 <div class="overlay"></div>
 	          	</div>
 		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
@@ -158,9 +327,10 @@
 
 						// Create an array of typing text
 						const typingTexts = [
-						'Software Development Engineer  ',
-						'AI/ML Enthusiast  ',
-						'Student @ University Of Colorado Boulder   ',
+						'Software Engineer  ',
+						'AI/ML Engineer  ',
+						'Backend Developer ',
+						'Student @ CU Boulder   ',
 						];
 
 						// Create a function to display the typing animation for a given text
@@ -212,21 +382,23 @@
 								<div class="row">
 									<div class="col-sm-6 col-md-5">
 									  <div class="about-img">
-										<img src="images/about-me.jpg" class="img-fluid rounded b-shadow-a" alt="">
+										<img src="images/about-me1.png" class="profile-img" alt="">
 									  </div>
 									</div>
 									<!-- Details next to profile image -->
 									<div class="col-sm-6 col-md-7">
 									  <div class="about-info">
-										<p><span class="title-s">Name: </span> <span>Shashidhar Reddy Ananthula</span></p>
+										<p><span class="title-s"><strong>Name:</strong>&nbsp; </span> <span>Shashidhar Reddy Ananthula</span></p>
+
+										
 										<!-- <p><span class="title-s">Job Role: </span> <span>Senior Data Analyst</span></p>
 										<p><span class="title-s">Experience: </span> <span>5 Years 3 Months</span></p> -->
-										<p><span class="title-s">Address: </span> <span>Boulder, Colorado, USA</span></p>
+										<p><span class="title-s"><strong>Address:</strong>&nbsp; </span> <span>Boulder, Colorado, USA</span></p>
 									  </div>
 									</div>
 								  </div>
 
-								<div class="skill-mf">
+								<!-- <div class="skill-mf">
 									<p class="title-s">Skills</p>
 									<span>JAVA</span> <span class="pull-right">95%</span>
 									<div class="progress">
@@ -269,6 +441,108 @@
 										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
 											aria-valuemax="100"></div>
 									</div>
+								</div> -->
+
+								<!-- ===== Technical Expertise (Icons) - Left Column ===== -->
+								<div class="tech-mf mt-4">
+								<p class="title-s">Technical Expertise</p>
+
+									<div class="tech-grid">
+
+										<div class="tech-block">
+										<p class="tech-title"><i class="fa-solid fa-code"></i> Languages</p>
+											<div class="tech-items">
+												<span class="tech-item"><i class="fa-brands fa-java"></i> Java</span>
+												<span class="tech-item"><i class="fa-brands fa-python"></i> Python</span>
+												<span class="tech-item"><i class="fa-solid fa-code"></i> C++</span>
+												<span class="tech-item"><i class="fa-brands fa-js"></i> JavaScript</span>
+
+												
+												<span class="tech-item"><i class="fa-solid fa-database"></i> SQL</span>
+											</div>
+											</div>
+
+											<div class="tech-block">
+											<p class="tech-title"><i class="fa-solid fa-cloud"></i> Cloud & DevOps</p>
+											<div class="tech-items">
+												<span class="tech-item"><i class="fa-brands fa-github"></i> Git/GitHub</span>
+												<span class="tech-item"><i class="fa-brands fa-docker"></i> Docker</span>
+												<span class="tech-item"><i class="fa-solid fa-network-wired"></i> Kubernetes</span>
+												<span class="tech-item"><i class="fa-solid fa-gear"></i> CI/CD (Jenkins)</span>
+												<span class="tech-item"><i class="fa-brands fa-aws"></i> AWS</span>
+												<span class="tech-item"><i class="fa-brands fa-google"></i> Google Cloud</span>
+												<span class="tech-item"><i class="fa-solid fa-vial"></i> Unit Testing</span>
+												<span class="tech-item"><i class="fa-solid fa-vial"></i> JUnit</span>
+
+											</div>
+											</div>
+
+											<div class="tech-block">
+											<p class="tech-title"><i class="fa-solid fa-server"></i> Backend</p>
+											<div class="tech-items">
+												<span class="tech-item"><i class="fa-solid fa-leaf"></i> Spring Boot</span>
+												<span class="tech-item"><i class="fa-solid fa-flask"></i> Flask</span>
+												<span class="tech-item"><i class="fa-brands fa-node-js"></i> Node.js</span>
+												<span class="tech-item"><i class="fa-solid fa-link"></i> REST APIs</span>
+												<span class="tech-item"><i class="fa-solid fa-diagram-project"></i> Microservices</span>
+												<span class="tech-item"><i class="fa-solid fa-bolt"></i> Socket.IO</span>
+
+											</div>
+											</div>
+
+											<div class="tech-block">
+											<p class="tech-title"><i class="fa-solid fa-desktop"></i> Frontend</p>
+											<div class="tech-items">
+												<span class="tech-item"><i class="fa-brands fa-react"></i> React.js</span>
+												<span class="tech-item"><i class="fa-solid fa-layer-group"></i> Next.js</span>
+												<span class="tech-item"><i class="fa-solid fa-code"></i> TypeScript</span>
+												<span class="tech-item"><i class="fa-brands fa-html5"></i> HTML</span>
+												<span class="tech-item"><i class="fa-brands fa-css3-alt"></i> CSS</span>
+												<span class="tech-item"><i class="fa-brands fa-bootstrap"></i> Bootstrap</span>
+											</div>
+											</div>
+
+											<div class="tech-block">
+											<p class="tech-title"><i class="fa-solid fa-database"></i> Databases & Caching</p>
+											<div class="tech-items">
+												<span class="tech-item"><i class="fa-solid fa-database"></i> PostgreSQL</span>
+												<span class="tech-item"><i class="fa-solid fa-database"></i> MySQL</span>
+												<span class="tech-item"><i class="fa-solid fa-leaf"></i> MongoDB</span>
+												<span class="tech-item"><i class="fa-solid fa-cubes"></i> VectorDB</span>
+												<span class="tech-item"><i class="fa-solid fa-bolt"></i> Redis</span>
+												<span class="tech-item"><i class="fa-solid fa-magnifying-glass"></i> Indexing/Queries</span>
+											</div>
+											</div>
+
+											<div class="tech-block">
+											<p class="tech-title"><i class="fa-solid fa-brain"></i> AI / ML / GenAI</p>
+											<div class="tech-items">
+												<span class="tech-item"><i class="fa-solid fa-microchip"></i> TensorFlow</span>
+												<span class="tech-item"><i class="fa-solid fa-microchip"></i> PyTorch</span>
+												<span class="tech-item"><i class="fa-solid fa-chart-line"></i> Scikit-learn</span>
+												<span class="tech-item"><i class="fa-solid fa-table"></i> Pandas</span>
+												<span class="tech-item"><i class="fa-solid fa-calculator"></i> NumPy</span>
+												<span class="tech-item"><i class="fa-solid fa-comments"></i> LangChain</span>
+												<span class="tech-item"><i class="fa-solid fa-diagram-project"></i> LangGraph</span>
+												<span class="tech-item"><i class="fa-solid fa-brain"></i> Transformers</span>
+
+												<span class="tech-item"><i class="fa-solid fa-magnifying-glass"></i> RAG</span>
+												<span class="tech-item"><i class="fa-solid fa-link"></i> FastAPI</span>
+												<span class="tech-item"><i class="fa-solid fa-wand-magic-sparkles"></i> Agentic AI</span>
+												<span class="tech-item"><i class="fa-solid fa-diagram-project"></i> MCP</span>
+											</div>
+											</div>
+
+											<div class="tech-block">
+											<p class="tech-title"><i class="fa-solid fa-wave-square"></i> Streaming & Big Data</p>
+											<div class="tech-items">
+												<span class="tech-item"><i class="fa-solid fa-radio"></i> Kafka</span>
+												<span class="tech-item"><i class="fa-solid fa-bolt"></i> Spark</span>
+												<span class="tech-item"><i class="fa-solid fa-hard-drive"></i> Hadoop</span>
+												<span class="tech-item"><i class="fa-solid fa-layer-group"></i> Hive</span>
+											</div>
+										</div>
+									</div>
 								</div>
 							</div>
 						</div>
@@ -281,7 +555,23 @@
 								<h1 class="big">About</h1>
 								<h2 class="mb-4">About Me</h2>
 								
-								<p>Currently pursuing Master's in Computer Science at University of Colorado Boulder with a 4.0 GPA, bringing expertise in software development, machine learning, and AI. Demonstrated ability to build high-performance systems with proven results: developed ML models achieving 95% accuracy, architected web applications handling 50,000+ transactions per second, and implemented scalable cloud-native solutions. Proficient in Java, Python, Spring Boot, React.js, PyTorch, TensorFlow, and cloud platforms (AWS, GCP) with strong foundation in algorithms, data structures, and distributed system design.</p>
+								<!-- <p>Currently pursuing Master's in Computer Science at University of Colorado Boulder with a 4.0 GPA, bringing expertise in software development, machine learning, and AI. Demonstrated ability to build high-performance systems with proven results: developed ML models achieving 95% accuracy, architected web applications handling 50,000+ transactions per second, and implemented scalable cloud-native solutions. Proficient in Java, Python, Spring Boot, React.js, PyTorch, TensorFlow, and cloud platforms (AWS, GCP) with strong foundation in algorithms, data structures, and distributed system design.</p> -->
+								<!-- ===== Professional Skills Section ===== -->
+								<!-- ===== Professional Skills Section ===== -->
+								<div class="about-text">
+									<p>
+										I am a highly driven <span class="highlight">Software Engineer</span> and <span class="highlight">AI-focused Computer Science graduate student</span> at the University of Colorado Boulder, maintaining a <span class="highlight">4.0 GPA</span>, with a strong foundation in building <span class="highlight">scalable, high-performance, and production-grade systems</span> across full-stack development, cloud infrastructure, and artificial intelligence. My experience spans architecting <span class="highlight">distributed web platforms</span>, designing <span class="highlight">microservice-based backends</span>, and deploying <span class="highlight">cloud-native applications</span> using modern DevOps practices. I have delivered measurable real-world impact through the systems I’ve built — from engineering <span class="highlight">Flask-based applications</span> that increased daily active users by <span class="highlight">95%</span>, to developing <span class="highlight">machine learning pipelines</span> achieving <span class="highlight">97% accuracy</span> and improving <span class="highlight">customer retention forecasting by 50%</span>. My technical expertise includes designing <span class="highlight">RESTful APIs</span>, <span class="highlight">microservices architectures</span>, <span class="highlight">real-time systems</span>, and <span class="highlight">data pipelines</span> using Java, Python, Spring Boot, Flask, React, Kafka, Redis, PostgreSQL, MongoDB, Docker, Kubernetes, AWS, and Google Cloud.
+									</p>
+
+
+									<p>
+										My core strength lies at the intersection of <span class="highlight">backend engineering</span>, <span class="highlight">AI/ML</span>, and <span class="highlight">distributed systems</span>. I have hands-on experience building intelligent platforms across <span class="highlight">machine learning</span>, <span class="highlight">deep learning</span>, and <span class="highlight">generative AI</span> — including <span class="highlight">multimodal systems</span> integrating <span class="highlight">large language models</span>, speech recognition, computer vision, <span class="highlight">RAG pipelines</span>, <span class="highlight">vector databases</span>, and <span class="highlight">agentic AI frameworks</span>. Through projects such as <span class="highlight">AI-powered productivity platforms</span>, <span class="highlight">healthcare AI systems</span>, and <span class="highlight">real-time communication applications</span>, I have consistently translated complex technical and business challenges into <span class="highlight">elegant, reliable, and scalable software solutions</span>. I approach engineering with a <span class="highlight">systems mindset</span>—prioritizing <span class="highlight">performance</span>, <span class="highlight">reliability</span>, <span class="highlight">maintainability</span>, and <span class="highlight">real-world value</span>—while continuously growing at the intersection of software systems and applied artificial intelligence.
+									</p>
+
+								</div>
+
+
+
 								<ul class="about-info mt-4 px-md-0 px-2">
 									<!-- <li class="d-flex"><span>Profile:</span> <span>Data Science &amp; Analytics</span></li>
 									<li class="d-flex"><span>Domain:</span> <span>Retail, Ecommerce, BFSI &amp; Digital Marketing</span></li> -->
@@ -320,7 +610,7 @@
           <div class="col-md-10 heading-section text-center ftco-animate">
           	<h1 class="big big-2">Resume</h1>
             <h2 class="mb-4">Resume</h2>
-            <p>Highly motivated and results-oriented Software Engineer with expertise in building and deploying scalable cloud-native applications. Proven ability to design, develop, and automate infrastructure for efficient and performant software solutions.</p>
+            <p>Software Engineer with strong foundations in distributed systems, backend development, machine learning, and Artificial Intelligence, with hands-on experience building and operating production-grade services on cloud platforms. Proven ability to design scalable, reliable systems, optimize performance, and deliver measurable impact in data- and AI-driven products.</p>
           </div>
         </div>
 
@@ -333,15 +623,29 @@
 		<div class="row">
 				<div class="col-md-6">
 					<div class="resume-wrap ftco-animate">
+						<span class="date">Sep 2025 - Dec 2025</span>
+						<h2>Software Engineering Intern</h2>
+						<span class="position">StateSimplify,</span>
+						<span class="mt-4">Oregon,USA</span>
+						<p class="mt-4">StateSimplify LLC is a technology-driven company based in Medford, Oregon, focused on building digital tools and software solutions that streamline user workflows and simplify complex online processes through intuitive product design, automation, and modern web technologies.
+							<ul>
+								<li> Designed an end-to-end ML regression system to predict contract award costs using structured, temporal, and textual data, integrating robust data ingestion and multimodal feature engineering (categorical features, dates, TF-IDF with dimensionality reduction).</li>
+								<li> Implemented model optimization and explainability using RandomizedSearchCV and SHAP, enabling interpretable predictions and reproducible inference through saved preprocessing pipelines, trained models, and unified prediction functions.</li>
+							</ul>
+						</p>
+					</div>
+
+				</div>
+				<div class="col-md-6">
+					<div class="resume-wrap ftco-animate">
 						<span class="date">May 2025 - Aug 2025</span>
 						<h2>Software Development Intern</h2>
 						<span class="position">Truve,</span>
 						<span class="mt-4">Boulder,USA</span>
 						<p class="mt-4">TruveHealth is a Boulder County, Colorado-based wellness company from Longmont that focuses on natural healing through plants and adaptogens, combining ethical innovation with pharmaceutical techniques to provide high-quality health and wellness products. 
 							<ul>
-								<li>Built a scalable Flask web app with Python, integrating RESTful APIs and a responsive front-end (HTML/CSS/JS), improving user engagement by 95%.</li>
-								<li>Assisted in designing, developing, and implementing machine learning models for predictive analytics and data-driven decision making. Trained and fine-tuned machine learning algorithms using frameworks like TensorFlow, PyTorch, or Scikit-learn.</li>
-								<li>Evaluated model performance using metrics such as accuracy, precision, recall, and F1-score to optimize predictions and achieved the accuracy of 97%.</li>
+								<li>Built and deployed a scalable Flask-based web application with RESTful APIs and a responsive frontend, increasing daily active users by 95% through improved performance and usability.</li>
+								<li> Implemented and optimized machine learning models using TensorFlow, PyTorch, and Scikit-learn, achieving 97% accuracy across evaluation metrics and improving customer retention forecasting by 50%.</li>
 							</ul>
 						</p>
 					</div>
@@ -356,8 +660,8 @@
 						<span class="mt-4">Hyderabad,India</span>
 						<p class="mt-4">
 							<ul>
-								<li>Collected, cleaned, and preprocessed large datasets using Python, Pandas, and NumPy to ensure high-quality input for ML models. Conducted exploratory data analysis to identify patterns and trends in data for feature engineering and model improvement.</li>
-								<li>Engineered predictive machine learning models, performing training and fine-tuning of algorithms with frameworks including TensorFlow, PyTorch, and Scikit-learn to enhance analytics capabilitiesand achieved the accuracy of 91%.</li>
+								<li>Preprocessed and analyzed large datasets using Python (Pandas, NumPy), performing missing-value handling, outlier analysis, normalization, and correlation analysis to improve data quality.</li>
+								<li>Trainedandvalidated predictive models using train/test splits and k-fold cross-validation, achieving 91% accuracy and enabling reliable data-driven insights.</li>
 							</ul>
 						</p>
 					</div>
@@ -367,14 +671,14 @@
 				<div class="col-md-6">
 					<div class="resume-wrap ftco-animate">
 						<span class="date">Feb 2024 - April 2024</span>
-						<h2>Software Engineer</h2>
+						<h2>Trainee Engineer</h2>
 						<span class="position">Publicis Sapient,</span>
 						<span class="mt-4">Delhi,India</span>
 						<p class="mt-4">Publicis Sapient is a digital business transformation company with 20,000+ people worldwide that partners with global organizations to create competitive advantage through Strategy and Consulting, Product, Experience, Engineering and Data capabilities.
 							<ul>
-								<li>Developed and maintained full-stack applications using Java, Spring Boot for backend and modern front-end frameworks like React.js. Designed and implemented RESTful APIs and Microservices using Spring Boot, Hibernate, and JPA to facilitate seamless communication between frontend and backend.</li>
-								<li>Develop dynamic and responsive UI/UX using HTML, CSS, JavaScript, TypeScript, and front-end libraries like Bootstrap for an enhanced user experience. Optimized backend performance by implementing efficient database queries, caching mechanisms (Redis), Kafka and indexing for MySQL, PostgreSQL and MongoDB databases.</li>
-								<li>Deployed, managed, and scaled applications on cloud platform like Google Cloud using Docker, Kubernetes, and CI/CD pipelines for automated deployment. Performed unit and integration testing using JUnit and Mockito to ensure application reliability.</li>
+								<li> Developed and maintained full-stack applications using Java (Spring Boot) and React, designing RESTful APIs and microservices with Hibernate and JPA to support high-throughput, low-latency distributed systems.</li>
+								<li> Improved backend performance and scalability using Redis caching, Kafka-based asynchronous messaging, and optimized indexing across MySQL, PostgreSQL, and MongoDB.</li>
+								<li>Deployed, scaled, and operated services on Google Cloud with Docker, Kubernetes, and CI/CD pipelines, contributing to system design decisions around scalability, fault tolerance, and reliability.</li>
 							</ul>
 						</p>
 					</div>
@@ -384,12 +688,12 @@
 				<div class="col-md-6">
 					<div class="resume-wrap ftco-animate">
 						<span class="date">Oct 2023 - Jan 2024</span>
-						<h2>Analyst</h2>
+						<h2>Associate Analyst</h2>
 						<span class="position">GlobalLogic,</span>
 						<span class="mt-4">Hyderabad,India</span>
 						<p class="mt-4">GlobalLogic, a Hitachi Group Company, is a full-lifecycle product development services leader that combines chip-to-cloud software engineering expertise and vertical industry experience to help customers design, build, and deliver next-generation products and digital experiences. 
 							<ul>
-								<li> Worked on categorizing data which is used for training the generative artificial intelligence(GenAI) models using Amazon sagemaker. Conducted quality assurance to validate results, achieving 90% accuracy.</li>
+								<li> Validated and categorized large datasets using Amazon SageMaker to generate high-quality training data for generative AI models, improving data accuracy to 90% and enhancing downstream model performance</li>
 							</ul>
 						</p>
 					</div>
@@ -431,7 +735,7 @@
 
     		<div class="row justify-content-center mt-5">
     			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="https://drive.google.com/file/d/1UH08yW9aKbtFnkdc_VYB5WEKTNWpt1TL/view?usp=sharing" class="btn btn-primary py-4 px-5">Download CV</a></p>
+    				<p><a href="https://drive.google.com/file/d/1jnJKE4XLJe9GZtpcB2Isdw373JAzFVt3/view?usp=sharing" class="btn btn-primary py-4 px-5">Download CV</a></p>
     			</div>
     		</div>
     	</div>
@@ -611,7 +915,7 @@
           			<span class="icon-globe"></span>
           		</div>
           		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="https://drive.google.com/file/d/1UH08yW9aKbtFnkdc_VYB5WEKTNWpt1TL/view?usp=sharing">resumelink</a></p>
+	            <p><a href="https://drive.google.com/file/d/1jnJKE4XLJe9GZtpcB2Isdw373JAzFVt3/view?usp=sharing">resumelink</a></p>
 	          </div>
           </div>
 
